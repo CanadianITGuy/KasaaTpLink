@@ -3,6 +3,8 @@ Kasa Controller (PHP 5.4 Compatible)
 This is a generic PHP controller (no framework required) to control TP-Link Kasa smart plugs through the Kasa Cloud API.
 It works with PHP 5.4 or later and uses cURL to communicate with the Kasa cloud service.
 
+> **Laravel version available:** the [`laravel/`](laravel/README.md) folder contains an installable Laravel 11/12 package (PHP 8.2+) with publishable configuration, a service provider, a facade and a test suite. The standalone scripts below remain available in `PHP_5/` and `PHP_8/`.
+
 ✨ Features
 
 Authenticate with Kasa Cloud and retrieve a token.
@@ -14,7 +16,9 @@ List all devices linked to your Kasa account.
 Redirects automatically to listDevices if no deviceId is set.
 
 📂 File Structure
-kasa-controller.php   # Main controller
+PHP_5/kasa-controller.php   # Standalone controller, PHP 5.4+
+PHP_8/KasaController        # Standalone controller, PHP 8+
+laravel/                    # Installable Laravel 11/12 package
 
 ⚙️ Configuration
 
