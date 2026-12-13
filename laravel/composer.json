@@ -1,0 +1,48 @@
+{
+    "name": "canadianitguy/kasaa-tplink",
+    "description": "Laravel package to control TP-Link Kasa smart plugs through the Kasa cloud API",
+    "type": "library",
+    "license": "MIT",
+    "keywords": [
+        "laravel",
+        "tplink",
+        "kasa",
+        "smart-plug",
+        "iot"
+    ],
+    "require": {
+        "php": "^8.2",
+        "illuminate/support": "^11.0|^12.0",
+        "illuminate/http": "^11.0|^12.0"
+    },
+    "require-dev": {
+        "orchestra/testbench": "^9.0|^10.0",
+        "phpunit/phpunit": "^11.0|^12.0"
+    },
+    "autoload": {
+        "psr-4": {
+            "CanadianITGuy\\KasaaTpLink\\": "src/"
+        }
+    },
+    "autoload-dev": {
+        "psr-4": {
+            "CanadianITGuy\\KasaaTpLink\\Tests\\": "tests/"
+        }
+    },
+    "extra": {
+        "laravel": {
+            "providers": [
+                "CanadianITGuy\\KasaaTpLink\\KasaaTpLinkServiceProvider"
+            ],
+            "aliases": {
+                "Kasa": "CanadianITGuy\\KasaaTpLink\\Facades\\Kasa"
+            }
+        }
+    },
+    "scripts": {
+        "test": "vendor/bin/phpunit"
+    },
+    "config": {
+        "sort-packages": true
+    }
+}
