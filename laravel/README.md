@@ -1,7 +1,7 @@
 # Kasaa TpLink (Laravel package)
 
 Installable Laravel 11/12 package to control TP-Link Kasa smart plugs through
-the Kasa cloud API. It is a clean rewrite of the standalone scripts in
+the Kasa cloud API. It is a clean rewrite of the standalone PHP 8 controller in
 [`CanadianITGuy/KasaaTpLink`](https://github.com/CanadianITGuy/KasaaTpLink):
 same API calls, but configuration via `config`/`.env`, dependency injection,
 exceptions instead of `exit()`, and an automated test suite.
@@ -145,7 +145,7 @@ composer test
 ## Security notes
 
 - Credentials stay in `.env`; no secret is stored in this package.
-- TLS verification is **on** by default (the old PHP 5 script disabled it).
+- TLS verification is **on** by default (the legacy standalone script disabled it).
 - The package never calls `exit()`, so it works inside queues, commands, tests
   and HTTP controllers.
 - This targets the legacy `tplinkcloud.com` API used by the original script.
